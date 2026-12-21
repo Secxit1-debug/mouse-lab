@@ -1,0 +1,12 @@
+*.log
+*.tmp
+*.sqlite*
+*.mlab
+*.csv
+*.zip
+*.exe
+!Release/XMouse.exe
+/*.png
+bin/
+obj/
+.vs/
